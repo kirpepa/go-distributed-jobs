@@ -30,7 +30,7 @@ services:
       retries: 10
 
   kafka:
-    image: bitnami/kafka:3.7.1
+    image: soldevelo/kafka:3.7.1
     container_name: go-distributed-jobs-kafka
     ports:
       - "9092:9092"
@@ -56,7 +56,7 @@ services:
       retries: 12
 
   kafka-init:
-    image: bitnami/kafka:3.7.1
+    image: soldevelo/kafka:3.7.1
     depends_on:
       kafka:
         condition: service_healthy
